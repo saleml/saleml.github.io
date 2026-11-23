@@ -15,7 +15,6 @@ Mantiq AI is my research group at MBZUAI.
 
 ### Postdoctoral Associates
 *   Karim Karimov (October 2026 &ndash;) working with Martin Takac
-*   Tiago da Silva (October 2025 &ndash;)
 *   Kshitij Mishra (July 2025 &ndash;) working with Nils Lukas
 *   Dushyant Chauhan (August 2025 &ndash;) working with Nils Lukas
 
@@ -32,6 +31,7 @@ Mantiq AI is my research group at MBZUAI.
 *   Mirat Aubakirov (2025 &ndash;) co-supervised with Fajri Koto
 
 ### Research Engineers / Visiting Students
+*   Utsav Shukla (Visiting Student, November 2026 &ndash;)
 *   Oussama Er-rahmany (Research Engineer, October 2026 &ndash;) working with Martin Takac
 *   Aida Usmanova (Visiting Student, August 2026 &ndash;)
 *   Mohssine Bakraoui (Research Engineer, October 2026 &ndash;; Visiting Student with Fakhri Karray, April &ndash; September 2026)
@@ -40,6 +40,7 @@ Mantiq AI is my research group at MBZUAI.
 
 ### Alumni
 
+*   Tiago da Silva (Postdoctoral Researcher, October 2025 &ndash; November 2026)
 *   Yuhan Liu (Postdoctoral Researcher, August 2025 &ndash; September 2026) working with Nils Lukas
 *   Yanda Li (Postdoctoral Researcher, September 2025 &ndash; June 2026) working with Martin Takac
 *   Aya El Mir (Research Engineer, November 2025 &ndash; July 2026) working with Martin Takac
