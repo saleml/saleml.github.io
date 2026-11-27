@@ -28,6 +28,7 @@ Mantiq AI is my research group at MBZUAI.
 *   Mohammad Ibrahim Ali Suleiman (2025 &ndash;)
 *   Alyaa Abdulla Rashid Alshawi Alghfeli (2025 &ndash;)
 *   Prince Jha (2025 &ndash;)
+*   Khoi Nguyen Pham Dang (2026 &ndash;)
 *   Mirat Aubakirov (2025 &ndash;) co-supervised with Fajri Koto
 
 ### Research Engineers / Visiting Students
