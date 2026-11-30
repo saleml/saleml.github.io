@@ -41,8 +41,7 @@ published: true
 
     <div class="home-section">
       <h4>Prospective students</h4>
-      <p>Apply to <a href="https://mbzuai.ac.ae/study/graduate-admission-process/" target="_blank">MBZUAI</a> and mention me as supervisor, after reaching out by email with your research experience and interests.</p>
-      <p>Visiting students with research interests aligned with mine can apply by email. I will not respond to LLM-generated emails or research statements.</p>
+      <p>I am not taking on new students, visiting students or postdocs at the moment. MBZUAI PhD and MSc applicants should apply through the <a href="https://mbzuai.ac.ae/study/graduate-admission-process/" target="_blank">admission process</a>.</p>
     </div>
 
   </aside>
