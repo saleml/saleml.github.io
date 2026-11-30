@@ -9,6 +9,8 @@ in a three-column scrollable layout:
 
 Thesis & edited volumes are rendered as a small appended section.
 
+An entry whose line ends with '% NOWEB' stays in the CV but is left off the site.
+
 Usage (from the site root):
     python3 scripts/sync_publications.py
 """
@@ -179,6 +181,9 @@ def parse_section(section_text: str):
             i = idx + 1
             continue
         args, i = result
+        eol = section_text.find("\n", i)
+        if re.search(r"%\s*NOWEB\b", section_text[i : eol if eol != -1 else None]):
+            continue
         entries.append(
             {
                 "year": args[0].strip(),
