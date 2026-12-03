@@ -51,12 +51,20 @@ published: true
     <p class="home-news-legend">* = equal contribution.</p>
     <ul class="home-news-list">
   <!-- NEWS:START -->
+  <li><span class="news-date news-highlight">December 2026</span> &mdash; <span class="news-highlight">2 Papers accepted</span> at AAAI 2027:
+    <ul class="news-papers">
+      <li><em>SCIRA: Pair-Free Defense Against Indirect Prompt Injection</em><div class="news-authors"><span class="pub-author-student">Haoyi Yang</span>, <strong class="pub-author-me">Salem Lahlou</strong>, <span class="pub-author-student">Kshitij Mishra</span>, Nils Lukas</div></li>
+      <li><em>OrbitSelect: Robust Data Selection over Prompt-Equivalence Orbits for Reinforcement Learning with Verifiable Rewards</em><div class="news-authors"><span class="pub-author-student">Haoyi Yang</span>, Yiwei Wang, Jiayuan Di, Dan Wu, Jiaqi Ge, <span class="pub-author-student">Kshitij Mishra</span>, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
+    </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Haoyi Yang</span> and <span class="pub-author-student">Kshitij Mishra</span>!</div>
+  </li>
   <li><span class="news-date news-highlight">October 2026</span> &mdash; Co-PI on an <strong>MBZUAI Innovation Program</strong> grant (999,165 AED, 12 months) for "Prompt Internalization for Enterprise AI Agents" - PI: Nils Lukas, Co-PI: Martin Takáč.</li>
   <li><span class="news-date news-highlight">September 2026</span> &mdash; <span class="news-highlight">2 Papers accepted</span> at NeurIPS 2026:
     <ul class="news-papers">
       <li><em>PROBE: Learning to Audit Policy Compliance in Tool-Using LLM Agents</em><div class="news-authors"><span class="pub-author-student">Kshitij Mishra</span>, <span class="pub-author-student">Abhijith Sharma</span>, Nils Lukas, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
       <li><em>Entropy-Gated Latent Recursion</em><div class="news-authors">Soham Bhattacharjee, <span class="pub-author-student">Dushyant Singh Chauhan</span>, <strong class="pub-author-me">Salem Lahlou</strong>, Martin Takáč, Nils Lukas</div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Kshitij Mishra</span>, <span class="pub-author-student">Abhijith Sharma</span> and <span class="pub-author-student">Dushyant Singh Chauhan</span>!</div>
   </li>
   <li><span class="news-date news-highlight">August 2026</span> &mdash; Tutorial <em>"Generative AI &amp; Large Language Models for Financial Markets"</em> at <a href="https://zangir.github.io/genai-finance-kdd2026/" target="_blank">KDD 2026</a>, Jeju Island (3 hours).</li>
   <li><span class="news-date news-highlight">August 2026</span> &mdash; Invited Talk <em>"GFlowNets: Learning to Sample in Proportion to Reward"</em> at Yandex School of Data Analysis, Russia.</li>
@@ -64,11 +72,13 @@ published: true
     <ul class="news-papers">
       <li><em>CopyShield: A Cross-Level Benchmark of Copyright Defenses in LLMs</em><div class="news-authors">Maryam Alshehyari, <span class="pub-author-student">Dushyant Singh Chauhan</span>, Samuele Poppi, Martin Takáč, <strong class="pub-author-me">Salem Lahlou</strong>, Nils Lukas</div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Dushyant Singh Chauhan</span>!</div>
   </li>
   <li><span class="news-date news-highlight">August 2026</span> &mdash; <span class="news-highlight">Paper accepted</span> at Findings of EMNLP 2026:
     <ul class="news-papers">
       <li><em>TRACER: Trace-Regularized Training Against Indirect Prompt Injection</em><div class="news-authors"><span class="pub-author-student">Kshitij Mishra</span>, <strong class="pub-author-me">Salem Lahlou</strong>, Nils Lukas</div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Kshitij Mishra</span>!</div>
   </li>
   <li><span class="news-date news-highlight">July 2026</span> &mdash; Awarded an <strong>IAAI Research Program</strong> grant (PI, 500,000 USD over 24 months) for "Trustworthy Agronomic Reasoning for Smallholder Advisory" - Co-PIs: Martin Takáč and Nils Lukas.</li>
   <li><span class="news-date news-highlight">July 2026</span> &mdash; Invited Talk <em>"A Gentle Introduction to LLM Reasoning"</em> at <a href="https://participant.mathmaroc.org/events/mmc-senior" target="_blank">Math&amp;Maroc Competition 2026</a>, Ben-Guerir, Morocco.</li>
@@ -78,22 +88,25 @@ published: true
     <ul class="news-papers">
       <li><em>Expert-Aided Causal Discovery of Ancestral Graphs</em><div class="news-authors"><span class="pub-author-student">Tiago da Silva</span>, Bruna Bazaluk, Eliezer de Souza da Silva, António Góis, <strong class="pub-author-me">Salem Lahlou</strong>, Dominik Heider, Samuel Kaski, Diego Mesquita, Adèle Helena Ribeiro</div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Tiago da Silva</span>!</div>
   </li>
   <li><span class="news-date news-highlight">June 2026</span> &mdash; <span class="news-highlight">Paper accepted</span> at UAI 2026:
     <ul class="news-papers">
-      <li><em>Particle GFlowNets: Rethinking Generative Marginalization Models</em><div class="news-authors"><span class="pub-author-student">Tiago Silva</span>, Diego Mesquita, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
+      <li><em>Particle GFlowNets: Rethinking Generative Marginalization Models</em><div class="news-authors"><span class="pub-author-student">Tiago da Silva</span>, Diego Mesquita, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Tiago da Silva</span>!</div>
   </li>
   <li><span class="news-date news-highlight">May 2026</span> &mdash; <span class="news-highlight">7 Papers accepted</span> at ICML 2026:
     <ul class="news-papers">
       <li><em>Zero-Shot Off-Policy Learning</em><div class="news-authors">Arip Asadulaev, Maksim Bobrin, <strong class="pub-author-me">Salem Lahlou</strong>, Dmitry V. Dylov, Fakhri Karray, Martin Takáč</div></li>
       <li><em>Bayesian Rain Field Reconstruction using Commercial Microwave Links and Diffusion Model Priors</em><div class="news-authors">Badr Moufad, Albina Ilina, Hai Victor Habi, <strong class="pub-author-me">Salem Lahlou</strong>, Yazid Janati, Hagit Messer, Eric Moulines</div></li>
-      <li><em>Path-dependent Discrete Amortized Inference (Oral)</em><div class="news-authors"><span class="pub-author-student">Tiago Silva</span>, Nikolay Malkin, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
-      <li><em>Avoid What You Know: Divergent Trajectory Balance for GFlowNets</em><div class="news-authors">Pedro Dall'Antonia, <span class="pub-author-student">Tiago Silva</span>, Daniel Csillag, <strong class="pub-author-me">Salem Lahlou</strong>, Diego Mesquita</div></li>
+      <li><em>Path-dependent Discrete Amortized Inference (Oral)</em><div class="news-authors"><span class="pub-author-student">Tiago da Silva</span>, Nikolay Malkin, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
+      <li><em>Avoid What You Know: Divergent Trajectory Balance for GFlowNets</em><div class="news-authors">Pedro Dall'Antonia, <span class="pub-author-student">Tiago da Silva</span>, Daniel Csillag, <strong class="pub-author-me">Salem Lahlou</strong>, Diego Mesquita</div></li>
       <li><em>Noise-Corrected GRPO: From Noisy Rewards to Unbiased Gradients</em><div class="news-authors"><span class="pub-author-student">Omar El Mansouri</span>, Fathinah Asma Izzati, Mohamed El Amine Seddik, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
       <li><em>CoRe: Collaborative Reasoning via Cross Teaching</em><div class="news-authors"><span class="pub-author-student">Kshitij Mishra</span>, <span class="pub-author-student">Mirat Aubakirov</span>, Martin Takáč, Nils Lukas, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
       <li><em>Position: Agentic AI Systems Should Be Making Bayes-Consistent Decisions</em><div class="news-authors">Theodore Papamarkou, Pierre Alquier, Matthias Bauer, Wray Buntine, Andrew J. Davison, Gintare Karolina Dziugaite, Maurizio Filippone, Andrew Y. K. Foong, Vincent Fortuin, Dimitris Fouskakis, Jes Frellsen, Eyke Hüllermeier, Theofanis Karaletsos, Mohammad Emtiyaz Khan, Nikita Kotelevskii, <strong class="pub-author-me">Salem Lahlou</strong>, Yingzhen Li, Fang Liu, Clare Lyle, Thomas Möllenhoff, Konstantina Palla, Maxim Panov, Yusuf Sale, Kajetan Schweighofer, Artem Shelmanov, Siddharth Swaroop, Martin Trapp, Willem Waegeman, Andrew Gordon Wilson, Alexey Zaytsev</div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Tiago da Silva</span>, <span class="pub-author-student">Omar El Mansouri</span>, <span class="pub-author-student">Kshitij Mishra</span> and <span class="pub-author-student">Mirat Aubakirov</span>!</div>
   </li>
   <li><span class="news-date news-highlight">April 2026</span> &mdash; Awarded an MBZUAI research grant (PI) for advancing GFlowNet research - Co-PI: Nils Lukas.</li>
   <li><span class="news-date news-highlight">April 2026</span> &mdash; Accepted invitation to serve as <strong>Program Committee Co-Chair</strong> for the Frontier AI Systems Workshop (FAISys), Xiamen, China, December 2026.</li>
@@ -103,16 +116,19 @@ published: true
       <li><em>FinChain: A Symbolic Benchmark for Verifiable Chain-of-Thought Financial Reasoning</em><div class="news-authors">Zhuohan Xie, Dhruv Sahnan, Debopriyo Banerjee, Georgi Georgiev, Rushil Thareja, <span class="pub-author-student">Hachem Madmoun</span>, Jinyan Su, Aaryamonvikram Singh, Yuxia Wang, Rui Xing, Fajri Koto, Haonan Li, Ivan Koychev, Tanmoy Chakraborty, <strong class="pub-author-me">Salem Lahlou</strong>, Veselin Stoyanov, Preslav Nakov</div></li>
       <li><em>SAHM: A Benchmark for Arabic Financial and Shariah-compliant Reasoning</em><div class="news-authors">Rania Elbadry, Sarfraz Ahmad*, Dani Bouch*, Momina Ahsan, Xueqing Peng, Jimin Huang, Muhra AlMahri, Marwa Elsaid Khalil, Yuxia Wang, <strong class="pub-author-me">Salem Lahlou</strong>, Veselin Stoyanov, Sophia Ananiadou, Preslav Nakov, Zhuohan Xie</div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Hachem Madmoun</span>!</div>
   </li>
   <li><span class="news-date news-highlight">April 2026</span> &mdash; <span class="news-highlight">Paper accepted</span> at Findings of ACL 2026:
     <ul class="news-papers">
       <li><em>Temporal Contrastive Decoding: A Training-Free Method for Large Audio-Language Models</em><div class="news-authors"><span class="pub-author-student">Yanda Li</span>, Yuhan Liu, Zirui Song, Yunchao Wei, Martin Takáč, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Yanda Li</span>!</div>
   </li>
   <li><span class="news-date news-highlight">April 2026</span> &mdash; <span class="news-highlight">Paper accepted</span> at NETYS 2026:
     <ul class="news-papers">
       <li><em>Byzantine Cheap Talk: Adversarial Resilience and Topology Effects in LLM Coordination Games</em><div class="news-authors"><span class="pub-author-student">Aya El Mir</span>, Martin Takáč, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Aya El Mir</span>!</div>
   </li>
   <li><span class="news-date news-highlight">March 2026</span> &mdash; Invited Area Chair for NeurIPS 2026.</li>
   <li><span class="news-date news-highlight">February 2026</span> &mdash; Organized the <a href="https://mlws.mbzuai.ac.ae" target="_blank">MBZUAI ML Winter School 2026</a>.</li>
@@ -121,17 +137,20 @@ published: true
     <ul class="news-papers">
       <li><em>Communication Enables Cooperation in LLM Agents: A Comparison with Curriculum-Based Approaches</em><div class="news-authors"><span class="pub-author-student">Hachem Madmoun</span>, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Hachem Madmoun</span>!</div>
   </li>
   <li><span class="news-date news-highlight">January 2026</span> &mdash; <span class="news-highlight">Paper accepted</span> at Findings of EACL 2026:
     <ul class="news-papers">
       <li><em>SD-E2: Semantic Exploration for Reasoning Under Token Budgets</em><div class="news-authors"><span class="pub-author-student">Kshitij Mishra</span>, Nils Lukas, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Kshitij Mishra</span>!</div>
   </li>
   <li><span class="news-date news-highlight">December 2025</span> &mdash; Received the <strong>Best Presentation Award</strong> at ICoIAS 2025 and the <strong>Top Reviewer Award</strong> at NeurIPS 2025.</li>
   <li><span class="news-date news-highlight">December 2025</span> &mdash; <span class="news-highlight">Paper accepted</span> at AAAI 2026:
     <ul class="news-papers">
       <li><em>Loss-guided Auxiliary Agents for Overcoming Mode Collapse in GFlowNets</em><div class="news-authors"><span class="pub-author-student">Idriss Malek</span>, <span class="pub-author-student">Aya Laajil</span>, <span class="pub-author-student">Abhijith Sharma</span>, Eric Moulines, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Idriss Malek</span>, <span class="pub-author-student">Aya Laajil</span> and <span class="pub-author-student">Abhijith Sharma</span>!</div>
   </li>
   <li><span class="news-date news-highlight">November 2025</span> &mdash; Invited talk at HSE University's HDI Lab (online).</li>
   <li><span class="news-date news-highlight">October 2025</span> &mdash; Co-organized the "Bayesianism in the Age of Modern AI" workshop at MBZUAI.</li>
@@ -139,6 +158,7 @@ published: true
     <ul class="news-papers">
       <li><em>TorchGFN: A PyTorch GFlowNet Library</em><div class="news-authors">Joseph D. Viviano*, <span class="pub-author-student">Omar G. Younis*</span>, <span class="pub-author-student">Sanghyeok Choi*</span>, Victor Schmidt, Yoshua Bengio, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Omar G. Younis</span> and <span class="pub-author-student">Sanghyeok Choi</span>!</div>
   </li>
   <li><span class="news-date news-highlight">September 2025</span> &mdash; Invited talk at Sorbonne University Abu Dhabi.</li>
   <li><span class="news-date news-highlight">September 2025</span> &mdash; Invited Area Chair for ICML 2026.</li>
@@ -146,6 +166,7 @@ published: true
     <ul class="news-papers">
       <li><em>SVRPBench: A Realistic Benchmark for Stochastic Vehicle Routing Problem</em><div class="news-authors">Ahmed Heakl*, <span class="pub-author-student">Yahia Salaheldin Shaaban*</span>, Martin Takac, <strong class="pub-author-me">Salem Lahlou</strong>, Zangir Iklassov</div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Yahia Salaheldin Shaaban</span>!</div>
   </li>
   <li><span class="news-date news-highlight">June 2025</span> &mdash; Co-PI on the <strong>Etihad</strong> flagship research project (450,000 USD per year, 24 months).</li>
   <li><span class="news-date news-highlight">June 2025</span> &mdash; Invited Area Chair for ICLR 2026.</li>
@@ -155,6 +176,7 @@ published: true
     <ul class="news-papers">
       <li><em>On the Privacy Risks of Spiking Neural Networks: A Membership Inference Analysis</em><div class="news-authors"><span class="pub-author-student">Junyi Guan*</span>, <span class="pub-author-student">Abhijith Sharma*</span>, Chong Tian, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
     </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Junyi Guan</span> and <span class="pub-author-student">Abhijith Sharma</span>!</div>
   </li>
   <li><span class="news-date news-highlight">February 2025</span> &mdash; Co-PI on the <strong>EnergyAI</strong> flagship research project (2M USD/year, 30 months).</li>
   <li><span class="news-date news-highlight">February 2025</span> &mdash; Talks at the <a href="https://emerging-ml.github.io/">MBZUAI&ndash;Berkeley Joint Workshop</a> and the <a href="https://mbzuai-paris.github.io/workshop-2025">MBZUAI Paris Workshop 2025</a>.</li>
