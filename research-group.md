@@ -31,6 +31,9 @@ Mantiq AI is my research group at MBZUAI.
 *   Khoi Nguyen Pham Dang (2026 &ndash;)
 *   Mirat Aubakirov (2025 &ndash;) co-supervised with Fajri Koto
 
+### Undergraduate Students
+*   Yelarys Yertaiuly (Directed Research, Fall 2026 only)
+
 ### Research Engineers / Visiting Students
 *   Utsav Shukla (Visiting Student, November 2026 &ndash;)
 *   Oussama Er-rahmany (Research Engineer, October 2026 &ndash;) working with Martin Takac
