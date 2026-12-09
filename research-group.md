@@ -32,7 +32,7 @@ Mantiq AI is my research group at MBZUAI.
 *   Mirat Aubakirov (2025 &ndash;) co-supervised with Fajri Koto
 
 ### Undergraduate Students
-*   Yelarys Yertaiuly (Directed Research, Fall 2026 only)
+*   Yelarys Yertaiuly (Directed Research, Fall 2026)
 
 ### Research Engineers / Visiting Students
 *   Utsav Shukla (Visiting Student, November 2026 &ndash;)
