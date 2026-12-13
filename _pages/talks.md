@@ -9,6 +9,8 @@ published: true
 
 ### 2026
 
+- **December 2026** &mdash; *Agentic AI.* Panelist at the <a href="https://mbzuai.ac.ae/news-events/events/ai-frontiers-summit-2026" target="_blank">MBZUAI AI Frontiers Summit 2026</a> (12 December 2026), Paris, France.
+
 - **October 2026** &mdash; *Probabilistic Machine Learning and LLMs / Foundation Models.* Panelist at &ldquo;Rethinking the Role of Bayesianism in the Age of Modern AI&rdquo; (26&ndash;30 October 2026), Edinburgh, Scotland, UK.
 
 - **September 2026** &mdash; *Knowledge Pipeline: Deciding Whether an Agronomic Recommendation Should Reach the Farmer.* Invited presentation and panel at &ldquo;Researching What Matters: New Directions for AI in Agriculture&rdquo;, Webinar 5 of the Institute for Agriculture and AI (IAAI) and AGX AI series Transforming Agriculture with AI (online).
