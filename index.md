@@ -51,6 +51,7 @@ published: true
     <p class="home-news-legend">* = equal contribution.</p>
     <ul class="home-news-list">
   <!-- NEWS:START -->
+  <li><span class="news-date news-highlight">December 2026</span> &mdash; Panelist on <em>"Agentic AI"</em> at the <a href="https://mbzuai.ac.ae/news-events/events/ai-frontiers-summit-2026" target="_blank">MBZUAI AI Frontiers Summit 2026</a>, Paris, France.</li>
   <li><span class="news-date news-highlight">December 2026</span> &mdash; <span class="news-highlight">2 Papers accepted</span> at AAAI 2027:
     <ul class="news-papers">
       <li><em>SCIRA: Pair-Free Defense Against Indirect Prompt Injection</em><div class="news-authors"><span class="pub-author-student">Haoyi Yang</span>, <strong class="pub-author-me">Salem Lahlou</strong>, <span class="pub-author-student">Kshitij Mishra</span>, Nils Lukas</div></li>
