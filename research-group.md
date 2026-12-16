@@ -14,6 +14,7 @@ published: true
 Mantiq AI is my research group at MBZUAI.
 
 ### Postdoctoral Associates
+*   Ratnesh Joshi (December 2026 &ndash;)
 *   Karim Karimov (October 2026 &ndash;) working with Martin Takac
 *   Kshitij Mishra (July 2025 &ndash;) working with Nils Lukas
 *   Dushyant Chauhan (August 2025 &ndash;) working with Nils Lukas
