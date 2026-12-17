@@ -52,6 +52,13 @@ published: true
     <ul class="home-news-list">
   <!-- NEWS:START -->
   <li><span class="news-date news-highlight">December 2026</span> &mdash; Panelist on <em>"Agentic AI"</em> at the <a href="https://mbzuai.ac.ae/news-events/events/ai-frontiers-summit-2026" target="_blank">MBZUAI AI Frontiers Summit 2026</a>, Paris, France.</li>
+  <li><span class="news-date news-highlight">December 2026</span> &mdash; <span class="news-highlight">2 Papers accepted</span> at ICLR 2027:
+    <ul class="news-papers">
+      <li><em>Breaking the Martingale Curse: Multi-Agent Debate via Epistemic Asymmetry</em><div class="news-authors"><span class="pub-author-student">Yuhan Liu</span>, Juntian Zhang, Yichen Wu, Martin Takáč, <strong class="pub-author-me">Salem Lahlou</strong>, Xiuying Chen, Nils Lukas</div></li>
+      <li><em>Selection Is Not Learning: Choosing Model Futures</em><div class="news-authors"><span class="pub-author-student">Haoyi Yang</span>, <span class="pub-author-student">Kshitij Mishra</span>, Nils Lukas, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
+    </ul>
+    <div class="news-congrats">Congratulations to <span class="pub-author-student">Yuhan Liu</span>, <span class="pub-author-student">Haoyi Yang</span> and <span class="pub-author-student">Kshitij Mishra</span>!</div>
+  </li>
   <li><span class="news-date news-highlight">December 2026</span> &mdash; <span class="news-highlight">2 Papers accepted</span> at AAAI 2027:
     <ul class="news-papers">
       <li><em>SCIRA: Pair-Free Defense Against Indirect Prompt Injection</em><div class="news-authors"><span class="pub-author-student">Haoyi Yang</span>, <strong class="pub-author-me">Salem Lahlou</strong>, <span class="pub-author-student">Kshitij Mishra</span>, Nils Lukas</div></li>
