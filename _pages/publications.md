@@ -100,7 +100,6 @@ published: true
 <p class="pub-year">2026</p>
 <ul>
 <li><strong>How Hybrid Language Models Use Attention and Recurrent State for In-Context Memory.</strong> <em>arXiv:2612.28608</em><div class="pub-authors"><span class="pub-author-student">Kirill Dubovikov</span>, Martin Takáč, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
-<li><strong>What Score Distillation Transfers to Compact Dense Retrievers.</strong> <em>Under review at WSDM 2027</em><div class="pub-authors"><span class="pub-author-student">Kirill Dubovikov</span>, Martin Takáč, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
 <li><strong><a href="https://yelarys.substack.com/p/stress-testing-activation-interventions" target="_blank">Stress-Testing Activation Interventions Against Reward Hacking in Reinforcement Learning</a>.</strong> <em>Blog post, December 2026</em><div class="pub-authors"><span class="pub-author-student">Yelarys Yertaiuly</span>, <strong class="pub-author-me">Salem Lahlou</strong></div></li>
 </ul>
 <p class="pub-year">2025</p>
