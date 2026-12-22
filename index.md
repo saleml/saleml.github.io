@@ -52,6 +52,7 @@ published: true
     <ul class="home-news-list">
   <!-- NEWS:START -->
   <li><span class="news-date news-highlight">December 2026</span> &mdash; Panelist on <em>"Agentic AI"</em> at the <a href="https://mbzuai.ac.ae/news-events/events/ai-frontiers-summit-2026" target="_blank">MBZUAI AI Frontiers Summit 2026</a>, Paris, France.</li>
+  <li><span class="news-date news-highlight">December 2026</span> &mdash; Served as <strong>Program Committee Co-Chair</strong> of the <a href="https://www.faisys.net/2026/" target="_blank">Frontier AI Systems Workshop (FAISys 2026)</a>, Xiamen, China.</li>
   <li><span class="news-date news-highlight">December 2026</span> &mdash; <span class="news-highlight">Paper accepted</span> at EACL 2027 Industry Track: <ul class="news-papers"><li><em>PETRA: Transforming Web Text for Petroleum-Engineering Domain Adaptation</em><div class="news-authors"><span class="pub-author-student">Kirill Dubovikov</span>, <span class="pub-author-student">Omar El Mansouri</span>, <span class="pub-author-student">Hachem Madmoun</span>, <span class="pub-author-student">Yanda Li</span>, <span class="pub-author-student">Sandeep Kumar</span>, <span class="pub-author-student">Aya El Mir</span>, Supriyo Ghosh, Writabrata Bhattacharya, Adrian Garcia-Garcia, Onkar Pandit, Sunil Kumar Sahu, Federico Castanedo, Larry Murray, Martin Takáč, <strong class="pub-author-me">Salem Lahlou</strong></div></li></ul><div class="news-congrats">Congratulations to <span class="pub-author-student">Kirill Dubovikov</span> and team!</div></li>
   <li><span class="news-date news-highlight">December 2026</span> &mdash; <span class="news-highlight">2 Papers accepted</span> at ICLR 2027:
     <ul class="news-papers">
@@ -118,7 +119,6 @@ published: true
     <div class="news-congrats">Congratulations to <span class="pub-author-student">Tiago da Silva</span>, <span class="pub-author-student">Omar El Mansouri</span>, <span class="pub-author-student">Kshitij Mishra</span> and <span class="pub-author-student">Mirat Aubakirov</span>!</div>
   </li>
   <li><span class="news-date news-highlight">April 2026</span> &mdash; Awarded an MBZUAI research grant (PI) for advancing GFlowNet research - Co-PI: Nils Lukas.</li>
-  <li><span class="news-date news-highlight">April 2026</span> &mdash; Accepted invitation to serve as <strong>Program Committee Co-Chair</strong> for the Frontier AI Systems Workshop (FAISys), Xiamen, China, December 2026.</li>
   <li><span class="news-date news-highlight">April 2026</span> &mdash; Accepted invitation to serve as <strong>Member, Host Scientific Committee</strong> for the International Olympiad in Artificial Intelligence (IOAI) 2026, and developed a task for the Main Contest.</li>
   <li><span class="news-date news-highlight">April 2026</span> &mdash; <span class="news-highlight">2 Papers accepted</span> at ACL 2026:
     <ul class="news-papers">
