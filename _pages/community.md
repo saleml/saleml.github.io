@@ -10,6 +10,7 @@ published: true
 ### Conference Roles
 
 - **Area Chair** &mdash; ICLR (2026, 2027), ICML (2026, 2027), NeurIPS (2026), ICOMP (2026), AAAI (2027, Senior PC).
+- **Poster Co-Chair** &mdash; Abu Dhabi AgriAI Forum, the inaugural annual conference of the Institute for Agriculture and AI (IAAI), at MBZUAI (March 2027).
 - **Program Chair or Co-Chair** &mdash; Netys (2025), WebConf PhD Symposium track (2026), Frontier AI Systems Workshop (FAISys, 2026).
 - **Member, Host Scientific Committee** &mdash; International Olympiad in Artificial Intelligence (IOAI) 2026.
 - **Local Chair** &mdash; AISTATS (2026).
