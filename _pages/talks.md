@@ -9,6 +9,8 @@ published: true
 
 ### 2026
 
+- **December 2026** &mdash; *A Gentle Introduction to LLM Reasoning.* Invited talk at EuroMed University of Fes, Morocco. <a href="https://lahlou.org/euromed_talk_2026" target="_blank">slides</a>
+
 - **December 2026** &mdash; *Agentic AI.* Panelist at the <a href="https://mbzuai.ac.ae/news-events/events/ai-frontiers-summit-2026" target="_blank">MBZUAI AI Frontiers Summit 2026</a> (12 December 2026), Paris, France.
 
 - **October 2026** &mdash; *Probabilistic Machine Learning and LLMs / Foundation Models.* Panelist at &ldquo;Rethinking the Role of Bayesianism in the Age of Modern AI&rdquo; (26&ndash;30 October 2026), Edinburgh, Scotland, UK.
